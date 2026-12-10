@@ -101,3 +101,24 @@ The application includes:
 - Files are classified by extension, not content.
 - Subfolders are not processed recursively.
 - Existing destination files are skipped.
+## Creating Sample Files
+
+Run these commands in Windows PowerShell:
+
+    New-Item -ItemType Directory -Path test_files -Force
+    New-Item -ItemType File -Path test_files/photo.jpg,test_files/report.pdf,test_files/song.mp3
+
+The test_files and organized folders are excluded
+from GitHub using .gitignore.
+
+The organized folder is created automatically
+when the application runs in apply mode.
+
+On Linux or macOS, use python3 instead of py.
+
+## Project Structure
+
+- organizer.py: Main Python application.
+- README.md: Project documentation.
+- .gitignore: Excludes generated files.
+- contributions/: Individual contribution record.
